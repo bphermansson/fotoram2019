@@ -48,5 +48,10 @@
     "ts-node": "~7.0.0",
     "tslint": "~5.15.0",
     "typescript": "^3.9.7"
+  },
+  "overrides": {
+    "tar": "^8.0.2",
+    "http-cache-semantics": "^4.3.0",
+    "cross-spawn": "^6.0.6"
   }
 }
